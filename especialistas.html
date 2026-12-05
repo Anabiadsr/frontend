@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="PT-BR">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -25,17 +25,27 @@
 
     <main class="paginaEspecialistas">
 
-        <section class="cabecalhoEspecialistas">
-            <h1>Vídeos Informativos</h1>
+        <header class="mb-8" style="background: transparent !important; width: 100%;">
+            <div style="width: 100%; background: linear-gradient(135deg, #212952 0%, #171e3d 100%); padding: 22px 35px; border-radius: 20px; box-shadow: 0 10px 25px rgba(33, 41, 82, 0.25); display: flex; align-items: center; justify-content: space-between; box-sizing: border-box;">
+                <!-- Espaçador invisível para manter o título perfeitamente centralizado -->
+                <div class="w-10 hidden sm:block"></div>
 
-            <a href="index.html">
-                <button class="proximaPagina">
-                    &#10095;
-                </button>
-            </a>
-        </section>
+                <div class="text-center">
+                    <h1 style="color: #ffffff !important; font-family: 'Poppins', sans-serif, system-ui; font-size: 30px; font-weight: 800; margin: 0; letter-spacing: -0.5px; line-height: 1.1;">
+                        Vídeos Informativos
+                    </h1>
+                </div>
 
-    
+                <!-- Botão padrão para voltar ao index.html -->
+                <a href="index.html" 
+                   title="Voltar para a página inicial" 
+                   aria-label="Voltar para a página inicial"
+                   class="w-10 h-10 rounded-full border border-white/20 bg-white/10 hover:bg-white hover:text-slate-900 text-white flex items-center justify-center transition shadow-sm shrink-0">
+                    <span class="text-sm font-bold leading-none">&#10095;</span>
+                </a>
+            </div>
+        </header>
+
         <div class="videoPrincipal">
             <video id="videoPrincipal" controls preload="metadata" class="w-full rounded-2xl shadow-lg bg-slate-900">
                 <source src="assets/videos/final-libras_fisio.mp4" type="video/mp4">
@@ -55,7 +65,7 @@
                     <div>
                         <h3 class="font-poppins font-bold text-slate-800 text-sm leading-tight mb-1">Acessibilidade e Fisioterapia no Trânsito.</h3>
                         <span class="inline-block bg-emerald-100 text-emerald-700 text-[11px] font-semibold px-2 py-0.5 rounded-full mb-1">Inclusão</span>
-                        <p class="text-xs text-slate-500 font-medium">Convidada SPI- Fioterapeuta Laís Fernanda <br><span class="text-[10px] text-slate-400">Com Libras</span></p>
+                        <p class="text-xs text-slate-500 font-medium">Convidada SPI - Fisioterapeuta Laís Fernanda <br><span class="text-[10px] text-slate-400">Com Libras</span></p>
                     </div>
                 </div>
 
@@ -81,7 +91,7 @@
                     <div>
                         <h3 class="font-poppins font-bold text-slate-800 text-sm leading-tight mb-1">Como o tempo do semáforo pode ser um problema na travessia?</h3>
                         <span class="inline-block bg-emerald-100 text-emerald-700 text-[11px] font-semibold px-2 py-0.5 rounded-full mb-1">Inclusão</span>
-                                               <p class="text-xs text-slate-500 font-medium">Especialista SPI- Ana Beatriz e Maria José <br><span class="text-[10px] text-slate-400">Com Libras</span></p>
+                        <p class="text-xs text-slate-500 font-medium">Especialista SPI - Ana Beatriz e Maria José <br><span class="text-[10px] text-slate-400">Com Libras</span></p>
                     </div>
                 </div>
 
@@ -98,7 +108,6 @@
                     </div>
                 </div>
 
-                
             </div>
         </section>
 
@@ -107,7 +116,6 @@
     <script>
         function trocarVideo(caminhoVideo) {
             const video = document.getElementById('videoPrincipal');
-            
             video.src = caminhoVideo;
             video.load();
             video.play();
